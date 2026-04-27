@@ -13,7 +13,11 @@
       "Bash(rm -f /Users/Aleksei_Suprunov/Library/Caches/ms-playwright/mcp-chrome-7e90d50/chrome-linux/chrome.pid)",
       "Read(//Users/Aleksei_Suprunov/Library/Caches/ms-playwright/mcp-chrome-7e90d50/**)",
       "Bash(pkill -f \"mcp-chrome-7e90d50\")",
-      "Bash(kill 17362)"
+      "Bash(kill 17362)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
     ]
   }
 }
