@@ -1,0 +1,27 @@
+- generic [active] [ref=e1]:
+  - alert [ref=e46]
+  - generic [ref=e63]:
+    - generic [ref=e65]:
+      - heading "React Component Generator" [level=1] [ref=e67]
+      - generic [ref=e69]:
+        - generic [ref=e76]:
+          - generic [ref=e79]: Create a simple counter component
+          - img [ref=e82]
+        - generic [ref=e87]:
+          - textbox "Describe the React component you want to create..." [ref=e88]
+          - button [disabled] [ref=e89]:
+            - img [ref=e90]
+    - separator [ref=e93]
+    - generic [ref=e95]:
+      - generic [ref=e96]:
+        - tablist [ref=e98]:
+          - tab "Preview" [selected] [ref=e99]
+          - tab "Code" [ref=e100]
+        - generic [ref=e101]:
+          - button "Sign In" [ref=e102]
+          - button "Sign Up" [ref=e103]
+      - generic [ref=e107]:
+        - img [ref=e109]
+        - heading "Welcome to UI Generator" [level=3] [ref=e111]
+        - paragraph [ref=e112]: Start building React components with AI assistance
+        - paragraph [ref=e113]: Ask the AI to create your first component to see it live here

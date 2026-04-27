@@ -1,0 +1,111 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e52]:
+          - generic [ref=e53]:
+            - generic [ref=e56]: Create a dashboard stats card component with metrics like revenue, users, and growth rate
+            - img [ref=e59]
+          - generic [ref=e62]:
+            - img [ref=e65]
+            - paragraph [ref=e72]: I'll create a polished dashboard stats card component for you.
+        - generic [ref=e19]:
+          - textbox "Describe the React component you want to create..." [ref=e20]
+          - button [disabled] [ref=e21]:
+            - img [ref=e22]
+    - separator [ref=e25]
+    - generic [ref=e27]:
+      - generic [ref=e28]:
+        - tablist [ref=e30]:
+          - tab "Preview" [ref=e31]
+          - tab "Code" [active] [selected] [ref=e32]
+        - generic [ref=e33]:
+          - button "Sign In" [ref=e34]
+          - button "Sign Up" [ref=e35]
+      - generic [ref=e77]:
+        - generic [ref=e85] [cursor=pointer]:
+          - img [ref=e86]
+          - generic [ref=e91]: App.jsx
+        - separator [ref=e92]
+        - code [ref=e97]:
+          - generic [ref=e98]:
+            - generic [ref=e100]:
+              - generic [ref=e103]: "1"
+              - generic [ref=e105]: "2"
+              - generic [ref=e106]:
+                - generic [ref=e107] [cursor=pointer]: 
+                - generic [ref=e108]: "3"
+              - generic [ref=e109]:
+                - generic [ref=e110] [cursor=pointer]: 
+                - generic [ref=e111]: "4"
+              - generic [ref=e112]:
+                - generic [ref=e113] [cursor=pointer]: 
+                - generic [ref=e114]: "5"
+              - generic [ref=e116]:
+                - generic [ref=e117] [cursor=pointer]: 
+                - generic [ref=e118]: "6"
+              - generic [ref=e120]: "7"
+              - generic [ref=e121]:
+                - generic [ref=e122] [cursor=pointer]: 
+                - generic [ref=e123]: "8"
+              - generic [ref=e125]: "9"
+              - generic [ref=e128]: "10"
+              - generic [ref=e131]: "11"
+              - generic [ref=e133]: "12"
+              - generic [ref=e135]: "13"
+              - generic [ref=e136]:
+                - generic [ref=e137] [cursor=pointer]: 
+                - generic [ref=e138]: "14"
+              - generic [ref=e140]:
+                - generic [ref=e141] [cursor=pointer]: 
+                - generic [ref=e142]: "15"
+              - generic [ref=e144]: "16"
+              - generic [ref=e146]: "17"
+              - generic [ref=e148]: "18"
+              - generic [ref=e150]: "19"
+              - generic [ref=e152]: "20"
+              - generic [ref=e154]: "21"
+              - generic [ref=e156]: "22"
+              - generic [ref=e157]:
+                - generic [ref=e158] [cursor=pointer]: 
+                - generic [ref=e159]: "23"
+              - generic [ref=e161]: "24"
+              - generic [ref=e163]: "25"
+              - generic [ref=e165]: "26"
+              - generic [ref=e167]: "27"
+            - generic [ref=e332]:
+              - generic [ref=e334]: "import { StatsCard } from '@/components/StatsCard';"
+              - generic [ref=e337]: "export default function App() {"
+              - generic [ref=e339]: return (
+              - generic [ref=e341]: <div className="min-h-screen bg-gradient-to-br
+              - generic [ref=e343]: from-slate-50 to-slate-100 p-6">
+              - generic [ref=e345]: <div className="max-w-6xl mx-auto">
+              - generic [ref=e347]: "{/* Header */}"
+              - generic [ref=e349]: <div className="mb-8">
+              - generic [ref=e351]: <h1 className="text-4xl font-bold
+              - generic [ref=e353]: text-gray-900 mb-2">Dashboard</h1>
+              - generic [ref=e355]: <p className="text-gray-600">Your business
+              - generic [ref=e357]: metrics at a glance</p>
+              - generic [ref=e359]: </div>
+              - generic [ref=e362]: "{/* Stats Grid */}"
+              - generic [ref=e364]: <div className="grid grid-cols-1
+              - generic [ref=e366]: md:grid-cols-2 lg:grid-cols-4 gap-6">
+              - generic [ref=e368]: <StatsCard
+              - generic [ref=e370]: label="Total Revenue"
+              - generic [ref=e372]: value="$48,500"
+              - generic [ref=e374]: change="+12.5%"
+              - generic [ref=e376]: trend="up"
+              - generic [ref=e378]: icon="TrendingUp"
+              - generic [ref=e380]: color="indigo"
+              - generic [ref=e382]: />
+              - generic [ref=e384]: <StatsCard
+              - generic [ref=e386]: label="Active Users"
+              - generic [ref=e388]: value="2,847"
+              - generic [ref=e390]: change="+8.2%"
+              - generic [ref=e392]: trend="up"
+            - textbox "Editor content" [ref=e394]
+  - alert [ref=e46]
+  - generic [ref=e76]:
+    - alert
+    - alert

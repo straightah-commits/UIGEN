@@ -1,0 +1,33 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e52]:
+          - generic [ref=e53]:
+            - generic [ref=e56]: Create a dashboard stats card component with metrics like revenue, users, and growth rate
+            - img [ref=e59]
+          - generic [ref=e62]:
+            - img [ref=e65]
+            - paragraph [ref=e72]: I'll create a polished dashboard stats card component for you.
+        - generic [ref=e19]:
+          - textbox "Describe the React component you want to create..." [ref=e20]
+          - button [disabled] [ref=e21]:
+            - img [ref=e22]
+    - separator [ref=e25]
+    - generic [ref=e27]:
+      - generic [ref=e28]:
+        - tablist [ref=e30]:
+          - tab "Preview" [active] [selected] [ref=e31]
+          - tab "Code" [ref=e32]
+        - generic [ref=e33]:
+          - button "Sign In" [ref=e34]
+          - button "Sign Up" [ref=e35]
+      - iframe [ref=e396]:
+        - generic [ref=f4e5]:
+          - heading "Dashboard" [level=1] [ref=f4e6]
+          - paragraph [ref=f4e7]: Your business metrics at a glance
+  - alert [ref=e46]
+  - generic [ref=e76]:
+    - alert
+    - alert

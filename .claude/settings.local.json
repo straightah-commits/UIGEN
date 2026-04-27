@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "mcp__playwright",
+      "Bash(node:*)",
+      "Bash(curl:*)",
+      "Bash(xxd)",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(grep -r LanguageModelV2 node_modules/@ai-sdk/provider/dist/*.d.ts)",
+      "Bash(grep -v \"^$\")",
+      "Bash(open http://localhost:3000)",
+      "Bash(rm -f /Users/Aleksei_Suprunov/Library/Caches/ms-playwright/mcp-chrome-7e90d50/chrome-linux/chrome.pid)",
+      "Read(//Users/Aleksei_Suprunov/Library/Caches/ms-playwright/mcp-chrome-7e90d50/**)",
+      "Bash(pkill -f \"mcp-chrome-7e90d50\")",
+      "Bash(kill 17362)"
+    ]
+  }
+}

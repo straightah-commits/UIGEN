@@ -1,0 +1,85 @@
+[     139ms] [ERROR] ./src/lib/prompts/generation.tsx:34:94
+Parsing ecmascript source code failed
+  32 | Any npm package can be imported directly — it is resolved via esm.sh at runtime. You do not need to install anything.
+  33 | 
+> 34 | * **Icons**: prefer `lucide-react` for all icons. Example: `import { TrendingUp, Users, Star } from 'lucide-react'`
+     |                                                                                              ^
+  35 | * **Charts**: use `recharts` for data visualizations (BarChart, LineChart, PieChart, etc.)
+  36 | * **Animation**: use Tailwind's built-in `transition`, `duration-*`, `ease-*`, and `animate-*` classes for most motion needs.
+  37 | * React 19 and ReactDOM are pre-loaded. Do not import from 'react-dom' directly — use hooks from 'react'.
+
+Expression expected
+
+Import trace:
+  App Route:
+    ./src/lib/prompts/generation.tsx
+    ./src/app/api/chat/route.ts @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2359
+[     186ms] [ERROR] ./src/lib/prompts/generation.tsx:34:94
+Parsing ecmascript source code failed
+  32 | Any npm package can be imported directly — it is resolved via esm.sh at runtime. You do not need to install anything.
+  33 | 
+> 34 | * **Icons**: prefer `lucide-react` for all icons. Example: `import { TrendingUp, Users, Star } from 'lucide-react'`
+     |                                                                                              ^
+  35 | * **Charts**: use `recharts` for data visualizations (BarChart, LineChart, PieChart, etc.)
+  36 | * **Animation**: use Tailwind's built-in `transition`, `duration-*`, `ease-*`, and `animate-*` classes for most motion needs.
+  37 | * React 19 and ReactDOM are pre-loaded. Do not import from 'react-dom' directly — use hooks from 'react'.
+
+Expression expected
+
+Import trace:
+  App Route:
+    ./src/lib/prompts/generation.tsx
+    ./src/app/api/chat/route.ts @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2359
+[     292ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js:14537
+[     439ms] [ERROR] ./src/lib/prompts/generation.tsx:34:94
+Parsing ecmascript source code failed
+  32 | Any npm package can be imported directly — it is resolved via esm.sh at runtime. You do not need to install anything.
+  33 | 
+> 34 | * **Icons**: prefer `lucide-react` for all icons. Example: `import { TrendingUp, Users, Star } from 'lucide-react'`
+     |                                                                                              ^
+  35 | * **Charts**: use `recharts` for data visualizations (BarChart, LineChart, PieChart, etc.)
+  36 | * **Animation**: use Tailwind's built-in `transition`, `duration-*`, `ease-*`, and `animate-*` classes for most motion needs.
+  37 | * React 19 and ReactDOM are pre-loaded. Do not import from 'react-dom' directly — use hooks from 'react'.
+
+Expression expected
+
+Import trace:
+  App Route:
+    ./src/lib/prompts/generation.tsx
+    ./src/app/api/chat/route.ts @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2359
+[     442ms] [LOG] {file: Object} @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_next-devtools_index_a9cb0712.js:16058
+[     476ms] [ERROR] ./src/lib/prompts/generation.tsx:34:94
+Parsing ecmascript source code failed
+  32 | Any npm package can be imported directly — it is resolved via esm.sh at runtime. You do not need to install anything.
+  33 | 
+> 34 | * **Icons**: prefer `lucide-react` for all icons. Example: `import { TrendingUp, Users, Star } from 'lucide-react'`
+     |                                                                                              ^
+  35 | * **Charts**: use `recharts` for data visualizations (BarChart, LineChart, PieChart, etc.)
+  36 | * **Animation**: use Tailwind's built-in `transition`, `duration-*`, `ease-*`, and `animate-*` classes for most motion needs.
+  37 | * React 19 and ReactDOM are pre-loaded. Do not import from 'react-dom' directly — use hooks from 'react'.
+
+Expression expected
+
+Import trace:
+  App Route:
+    ./src/lib/prompts/generation.tsx
+    ./src/app/api/chat/route.ts @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2359
+[     539ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js:5949
+[    4058ms] [ERROR] ./src/lib/prompts/generation.tsx:34:94
+Parsing ecmascript source code failed
+  32 | Any npm package can be imported directly — it is resolved via esm.sh at runtime. You do not need to install anything.
+  33 | 
+> 34 | * **Icons**: prefer `lucide-react` for all icons. Example: `import { TrendingUp, Users, Star } from 'lucide-react'`
+     |                                                                                              ^
+  35 | * **Charts**: use `recharts` for data visualizations (BarChart, LineChart, PieChart, etc.)
+  36 | * **Animation**: use Tailwind's built-in `transition`, `duration-*`, `ease-*`, and `animate-*` classes for most motion needs.
+  37 | * React 19 and ReactDOM are pre-loaded. Do not import from 'react-dom' directly — use hooks from 'react'.
+
+Expression expected
+
+Import trace:
+  App Route:
+    ./src/lib/prompts/generation.tsx
+    ./src/app/api/chat/route.ts @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2359
+[    4113ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js:5949
+[   29713ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js:5949

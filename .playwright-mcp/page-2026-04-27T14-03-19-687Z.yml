@@ -1,0 +1,110 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e53]:
+          - generic [ref=e56]: "Create a pricing card component with three tiers: Free, Pro, and Enterprise. Include feature lists, pricing, and a CTA button for each tier."
+          - img [ref=e59]
+        - generic [ref=e19]:
+          - textbox "Describe the React component you want to create..." [ref=e20]
+          - button [disabled] [ref=e21]:
+            - img [ref=e22]
+    - separator [ref=e25]
+    - generic [ref=e27]:
+      - generic [ref=e28]:
+        - tablist [ref=e30]:
+          - tab "Preview" [selected] [ref=e31]
+          - tab "Code" [ref=e32]
+        - generic [ref=e33]:
+          - button "Sign In" [ref=e34]
+          - button "Sign Up" [ref=e35]
+      - generic [ref=e39]:
+        - img [ref=e41]
+        - heading "Welcome to UI Generator" [level=3] [ref=e43]
+        - paragraph [ref=e44]: Start building React components with AI assistance
+        - paragraph [ref=e45]: Ask the AI to create your first component to see it live here
+  - generic [active]:
+    - generic [ref=e64]:
+      - generic [ref=e65]:
+        - generic [ref=e66]:
+          - navigation [ref=e67]:
+            - button "previous" [disabled] [ref=e68]:
+              - img "previous" [ref=e69]
+            - generic [ref=e71]:
+              - generic [ref=e72]: 1/
+              - text: "1"
+            - button "next" [disabled] [ref=e73]:
+              - img "next" [ref=e74]
+          - img
+        - generic [ref=e76]:
+          - link "Next.js 15.5.15 (outdated) Turbopack" [ref=e77] [cursor=pointer]:
+            - /url: https://nextjs.org/docs/messages/version-staleness
+            - img [ref=e78]
+            - generic "An outdated version detected (latest is 16.2.4), upgrade is highly recommended!" [ref=e80]: Next.js 15.5.15 (outdated)
+            - generic [ref=e81]: Turbopack
+          - img
+      - dialog "Build Error" [ref=e83]:
+        - generic [ref=e86]:
+          - generic [ref=e87]:
+            - generic [ref=e88]:
+              - generic [ref=e90]: Build Error
+              - generic [ref=e91]:
+                - button "Copy Error Info" [ref=e92] [cursor=pointer]:
+                  - img [ref=e93]
+                - button "No related documentation found" [disabled] [ref=e95]:
+                  - img [ref=e96]
+                - link "Learn more about enabling Node.js inspector for server code with Chrome DevTools" [ref=e98] [cursor=pointer]:
+                  - /url: https://nextjs.org/docs/app/building-your-application/configuring/debugging#server-side-code
+                  - img [ref=e99]
+            - paragraph [ref=e108]: Parsing ecmascript source code failed
+          - generic [ref=e110]:
+            - generic [ref=e112]:
+              - img [ref=e114]
+              - generic [ref=e117]: ./src/lib/prompts/generation.tsx (34:94)
+              - button "Open in editor" [ref=e118] [cursor=pointer]:
+                - img [ref=e120]
+            - generic [ref=e123]:
+              - generic [ref=e124]: Parsing ecmascript source code failed
+              - generic [ref=e125]: 32 |
+              - generic [ref=e126]: Any npm package can be imported directly — it is resolved via esm.sh at runtime. You do not need to install anything.
+              - generic [ref=e127]: 33 |
+              - text: ">"
+              - generic [ref=e128]: 34 |
+              - generic [ref=e129]: "* **Icons**: prefer `"
+              - text: lucide-react
+              - generic [ref=e130]: "` for all icons. Example: `"
+              - text: import
+              - generic [ref=e131]: "{"
+              - text: TrendingUp, Users, Star
+              - generic [ref=e132]: "}"
+              - text: "from 'lucide-react'`"
+              - generic [ref=e133]: "|"
+              - text: ^
+              - generic [ref=e134]: 35 |
+              - generic [ref=e135]: "* **Charts**: use `"
+              - text: recharts
+              - generic [ref=e136]: "` for data visualizations (BarChart, LineChart, PieChart, etc.)"
+              - generic [ref=e137]: 36 |
+              - generic [ref=e138]: "* **Animation**: use Tailwind's built-in `"
+              - text: transition
+              - generic [ref=e139]: "`, `"
+              - text: duration-*
+              - generic [ref=e140]: "`, `"
+              - text: ease-*
+              - generic [ref=e141]: "`, and `"
+              - text: animate-*
+              - generic [ref=e142]: "` classes for most motion needs."
+              - generic [ref=e143]: 37 |
+              - generic [ref=e144]: "* React 19 and ReactDOM are pre-loaded. Do not import from 'react-dom' directly — use hooks from 'react'."
+              - generic [ref=e145]: "Expression expected Import trace: App Route: ./src/lib/prompts/generation.tsx ./src/app/api/chat/route.ts"
+        - generic [ref=e146]:
+          - generic [ref=e147]: "1"
+          - generic [ref=e148]: "2"
+    - button "Open issues overlay" [ref=e155] [cursor=pointer]:
+      - img [ref=e157]
+      - generic [ref=e159]:
+        - generic [ref=e160]: "0"
+        - generic [ref=e161]: "1"
+      - generic [ref=e162]: Issue
+  - alert [ref=e46]
